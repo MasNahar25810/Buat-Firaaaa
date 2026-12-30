@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pecahin Kodenyaa</title>
+
+    <link rel="stylesheet" href="kode.css">
+
+</head>
+<body bgcolor="white">
+    
+    <form onsubmit="return false;">
+
+        <h2>Kode ketiga</h2>
+
+        <p>Level 3 <font>Alert!!, semua jawaban menggunakan huruf kecil dan tidak double!!</font></p>
+
+        <label for="jawaban">Apa minuman favorit aku??</label>
+        <input type="text" name="jawaban" id="jawaban" placeholder="Jawab di sini...." autocomplete="off" autocorrect="off" autofocus required>
+
+        <button type="button" onclick="jawab()">Kirim Jawaban!!</button>
+
+    </form>
+
+    <script>
+        function jawab() {
+        const jawaban = document.getElementById("jawaban").value ;
+
+        const jawa = "kopi";
+
+        if(jawaban == "") {
+            alert("Jangan kosong dong cantikk");
+        } else if(jawaban != jawa ) {
+            alert ("Masa salah??");
+        }else {
+            alert("Benarrr, kerennnn");
+            window.location.href = "kode-4.htm";
+        }
+    }
+    </script>
+
+</body>
+</html>

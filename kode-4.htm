@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pecahin Kodenyaa</title>
+
+    <link rel="stylesheet" href="kode.css">
+
+</head>
+<body bgcolor="white">
+    
+    <form onsubmit="return false;">
+
+        <h2>Kode terakhir</h2>
+
+        <p>Level 4 <font>Alert!!, semua jawaban menggunakan huruf kecil dan tidak double!!</font></p>
+
+        <label for="jawaban">Aku paling suka di panggil apa??</label>
+        <input type="text" name="jawaban" id="jawaban" placeholder="Jawab di sini...." autocomplete="off" autocorrect="off" autofocus required>
+
+        <button type="button" onclick="jawab()">Kirim Jawaban!!</button>
+
+    </form>
+
+    <script>
+        function jawab() {
+        const jawaban = document.getElementById("jawaban").value ;
+
+        const jawa = "good boy";
+
+        if(jawaban == "") {
+            alert("Jangan kosong dong cantikk");
+        } else if(jawaban != jawa ) {
+            alert ("Masa salah??");
+        }else {
+            alert("Kamu berhasill, kerennnn");
+            window.location.href = "pesan.htm";
+        }
+    }
+    </script>
+
+</body>
+</html>

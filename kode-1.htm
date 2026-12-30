@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pecahin Kodenyaa</title>
+
+    <link rel="stylesheet" href="kode.css">
+
+</head>
+<body bgcolor="white">
+    
+    <form onsubmit="return false;">
+
+        <h2>Kode Pertama</h2>
+
+        <p>Level 1 <font>Alert!!, semua jawaban menggunakan huruf kecil dan tidak double!!</font></p>
+
+        <label for="jawaban">Bulan apa aku ulang tahun??</label>
+        <input type="text" name="jawaban" id="jawaban" placeholder="Jawab di sini...." autocomplete="off" autocorrect="off" autofocus required>
+
+        <button type="button" onclick="jawab()">Kirim Jawaban!!</button>
+
+    </form>
+
+    <script>
+        function jawab() {
+        const jawaban = document.getElementById("jawaban").value ;
+
+        const jawa = "agustus";
+
+        if(jawaban == "") {
+            alert("Jangan kosong dong cantikk");
+        } else if(jawaban != jawa ) {
+            alert ("Masa salah??");
+        }else {
+            alert("Benarrr, kerennnn");
+            window.location.href = "kode-2.htm";
+        }
+    }
+    </script>
+
+</body>
+</html>

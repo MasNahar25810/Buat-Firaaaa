@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pecahin Kodenyaa</title>
+
+    <link rel="stylesheet" href="kode.css">
+
+</head>
+<body bgcolor="white">
+    
+    <form onsubmit="return false;">
+
+        <h2>Kode Kedua</h2>
+
+        <p>Level 2 <font>Alert!!, khusus yang ini hanya angka</font></p>
+
+        <label for="jawaban">Berapa umur aku sekarang??</label>
+        <input type="number" name="jawaban" id="jawaban" placeholder="Jawab di sini...." autocomplete="off" autocorrect="off" autofocus required>
+
+        <button type="button" onclick="jawab()">Kirim Jawaban!!</button>
+
+    </form>
+
+    <script>
+        function jawab() {
+        const jawaban = document.getElementById("jawaban").value ;
+
+        const jawa = "16";
+
+        if(jawaban == "") {
+            alert("Jangan kosong dong cantikk");
+        } else if(jawaban != jawa ) {
+            alert ("Masa salah??");
+        }else {
+            alert("Benarrr, kerennnn");
+            window.location.href = "kode-3.htm";
+        }
+    }
+    </script>
+
+</body>
+</html>
