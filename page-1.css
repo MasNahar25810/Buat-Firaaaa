@@ -8,6 +8,7 @@ body {
     background-image: url(https://i.pinimg.com/736x/08/c7/2c/08c72c008957a85f7722384e6d13307a.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
+    background-size: cover;
 }
 
 form {
